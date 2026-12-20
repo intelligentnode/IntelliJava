@@ -1,3 +1,5 @@
+> **Legacy project:** IntelliJava is unmaintained.
+
 <p align="center">
 <img src="images/intelligent_java_header.png" width="500em">
 </p>
